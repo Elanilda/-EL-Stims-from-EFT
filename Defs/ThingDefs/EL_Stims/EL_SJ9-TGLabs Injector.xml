@@ -20,6 +20,8 @@
 每10秒对随机非骨骼身体部位造成1点代谢损伤，延迟0秒/持续420秒；
 痛苦×115%，延迟300秒/持续120秒。
 
+【自主治疗分类】
+特种
 【自主治疗条件】
 处于征召状态且当前温度不适宜且无损伤hediff。
 【自主治疗优先等级】
@@ -34,6 +36,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/SJ9-TGLabs/EL_SJ9-TGLabs</uiIconPath>
     <statBases>
       <MarketValue>148</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -158,7 +162,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_SJ9_TGLabs_Bulk</defName>
-    <label>制作4个SJ9-TGLabs战斗兴奋剂注射器</label>
+    <label>制作SJ9-TGLabs战斗兴奋剂注射器x4</label>
     <description>制作一批4支SJ9-TGLabs战斗兴奋剂注射器。</description>
     <jobString>正在制作SJ9-TGLabs战斗兴奋剂注射器。</jobString>
     <workAmount>1280</workAmount>

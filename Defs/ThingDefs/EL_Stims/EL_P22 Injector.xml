@@ -19,6 +19,8 @@
 移动速度×80%，延迟60秒/持续65秒；
 每秒消耗0.008休息值，延迟60秒/持续65秒。
 
+【自主治疗分类】
+生理改良
 【自主治疗条件】
 处于征召状态且身患需进行免疫的疾病hediff/处于征召状态且身上有累计伤害量大于60的已包扎的损伤hediff或数量合计大于等于5的已包扎的损伤hediff。
 【自主治疗优先等级】
@@ -33,6 +35,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/P22/EL_P22(22cpd)</uiIconPath>
     <statBases>
       <MarketValue>90</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -176,7 +180,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_P22_22cpd_Bulk</defName>
-    <label>制作4个P22(22号化合物)兴奋剂注射器</label>
+    <label>制作P22(22号化合物)兴奋剂注射器x4</label>
     <description>制作一批4支P22兴奋剂注射器。</description>
     <jobString>正在制作P22兴奋剂注射器。</jobString>
     <workAmount>1600</workAmount>

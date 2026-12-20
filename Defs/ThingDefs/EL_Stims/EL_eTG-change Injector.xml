@@ -20,6 +20,8 @@
 移动能力-10%，延迟60秒/持续60秒；
 愈合系数×90%，延迟60秒/持续60秒。
 
+【自主治疗分类】
+机体修复
 【自主治疗条件】
 处于征召状态且损伤hediff累计大于180/失血预计死亡时间小于等于游戏内4小时。
 【自主治疗优先等级】
@@ -34,6 +36,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/eTG-change/EL_eTG-change</uiIconPath>
     <statBases>
       <MarketValue>626</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -165,7 +169,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_eTGchange_Bulk</defName>
-    <label>批量制作eTG-change再生剂注射器</label>
+    <label>制作eTG-change再生剂注射器x4</label>
     <description>制作4支eTG-change再生剂注射器。</description>
     <jobString>正在批量制作eTG-change再生剂注射器。</jobString>
     <workAmount>3520</workAmount>

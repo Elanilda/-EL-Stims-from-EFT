@@ -41,11 +41,16 @@ namespace RimWorld
     public static class EL_DrugPolicy
     {
         /// <summary>
-        /// 判断def是否为本mod针剂(带EL_CompProperties_EFTStims标记组件)
+        /// 判断def是否参与本mod的针剂管理界面:
+        /// 1. 带EL_CompProperties_EFTStims标记组件的针剂;
+        /// 2. 挂EL_DefModExtension_StimAutoUse的物品(如SFEA金星/AI-2:
+        ///    参与自主治疗但无注射组件, 不进统一注射菜单)
         /// </summary>
         public static bool IsStimDef(ThingDef def)
         {
-            return def != null && def.GetCompProperties<EL_CompProperties_EFTStims>() != null;
+            return def != null
+                && (def.GetCompProperties<EL_CompProperties_EFTStims>() != null
+                    || def.GetModExtension<EL_DefModExtension_StimAutoUse>() != null);
         }
 
         // ------------------------------------------------------------

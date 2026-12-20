@@ -21,6 +21,8 @@
 愈合系数×85%，延迟60秒/持续60秒；
 每秒消耗0.011饮食值，延迟60秒/持续60秒。
 
+【自主治疗分类】
+止血、机体修复
 【自主治疗条件】
 失血速率预计死亡时间小于等于游戏内6小时。
 【自主治疗优先等级】
@@ -35,6 +37,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/Perfotoran/EL_Perfotoran</uiIconPath>
     <statBases>
       <MarketValue>318</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -156,7 +160,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_Perfotoran_Bulk</defName>
-    <label>批量制作Perfotoran人造血注射器</label>
+    <label>制作Perfotoran人造血注射器x4</label>
     <description>制作4支Perfotoran人造血注射器。</description>
     <jobString>正在批量制作Perfotoran人造血注射器。</jobString>
     <workAmount>2560</workAmount>

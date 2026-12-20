@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   条件加载配置:
+  - 根目录"/"必须显式挂载: 存在LoadFolders.xml时1.6原版加载器只加载
+    列出的文件夹, 不再自动挂载根目录——缺失该条会导致Defs/Languages/
+    Textures/About全部静默不加载(bugs261203-3实证: 全部针剂def缺失,
+    EL_StimBase父节点找不到引发SFEA数百条cross-reference雪崩;
+    1.7 Waylith加载器仍自动挂载根目录, 故1.7下未暴露)
+  - 1.6 / 1.7: 程序集按游戏版本隔离挂载(同SFEA, 防止同标识程序集先入为主)
   - /ModPatches: 存放mod兼容补丁, 仅当对应mod启用时整个文件夹才被挂载
     - ModPatches/Combat Extended/Patches/: Combat Extended (CETeam.CombatExtended) 兼容补丁
       (携带能力拆分/武器掌握映射, 以及为所有StimsFromEFT物品添加Bulk属性)
@@ -9,11 +15,13 @@
 <loadFolders>
   <v1.6>
     <li>/</li>
-    <!-- 注意: 子文件夹不能带前导斜杠, Path.Combine会把"/xxx"当作根路径解析到盘符根目录, 导致文件夹静默不加载 -->
+    <!-- 注意: 除根目录"/"外, 子文件夹不能带前导斜杠, Path.Combine会把"/xxx"当作根路径解析到盘符根目录, 导致文件夹静默不加载 -->
+    <li>1.6</li>
     <li IfModActive="CETeam.CombatExtended">ModPatches/Combat Extended</li>
   </v1.6>
   <v1.7>
     <li>/</li>
+    <li>1.7</li>
     <li IfModActive="CETeam.CombatExtended">ModPatches/Combat Extended</li>
   </v1.7>
 </loadFolders>

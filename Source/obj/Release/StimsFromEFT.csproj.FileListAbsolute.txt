@@ -5,3 +5,4 @@ c:\Users\73595\Desktop\艾兰\workplace\[EL]Stims from EFT\Source\obj\Release\St
 c:\Users\73595\Desktop\艾兰\workplace\[EL]Stims from EFT\Source\obj\Release\StimsFromEFT.AssemblyInfo.cs
 c:\Users\73595\Desktop\艾兰\workplace\[EL]Stims from EFT\Source\obj\Release\StimsFromEFT.csproj.CoreCompileInputs.cache
 c:\Users\73595\Desktop\艾兰\workplace\[EL]Stims from EFT\Source\obj\Release\StimsFromEFT.dll
+c:\Users\73595\Desktop\艾兰\workplace\[EL]Stims from EFT\1.7\Assemblies\StimsFromEFT.dll

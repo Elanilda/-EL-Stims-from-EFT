@@ -17,6 +17,8 @@
 听觉能力+20%，延迟0秒/持续900秒；
 每秒消耗0.001饮食值，延迟0秒/持续900秒。
 
+【自主治疗分类】
+感官增强、携行强化
 【自主治疗条件】
 处于征召状态时添加。
 【自主治疗优先等级】
@@ -31,6 +33,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/2A2-(b-TG)/EL_2A2-(b-TG)</uiIconPath>
     <statBases>
       <MarketValue>344</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -150,7 +154,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_2A2_bTG_Bulk</defName>
-    <label>制作4个2A2-(b-TG)兴奋剂注射器</label>
+    <label>制作2A2-(b-TG)兴奋剂注射器x4</label>
     <description>制作一批4支2A2-(b-TG)兴奋剂注射器。</description>
     <jobString>正在制作2A2-(b-TG)兴奋剂注射器。</jobString>
     <workAmount>1680</workAmount>

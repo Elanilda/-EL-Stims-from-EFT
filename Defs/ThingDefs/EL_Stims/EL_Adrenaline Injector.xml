@@ -20,6 +20,8 @@
 随机修复非骨骼身体部位4点/秒，延迟0秒/持续15秒；
 每秒消耗0.018饮食值，延迟30秒/持续30秒。
 
+【自主治疗分类】
+机体修复
 【自主治疗条件】
 处于征召状态且非solid部位各损伤hediff合计伤害量达到45。
 【自主治疗优先等级】
@@ -34,6 +36,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/Adrenaline/EL_Adrenaline</uiIconPath>
     <statBases>
       <MarketValue>81</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -153,7 +157,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_Adrenaline_Bulk</defName>
-    <label>制作4个肾上腺素注射器</label>
+    <label>制作肾上腺素注射器x4</label>
     <description>制作一批4支肾上腺素注射器。</description>
     <jobString>正在制作肾上腺素注射器。</jobString>
     <workAmount>800</workAmount>

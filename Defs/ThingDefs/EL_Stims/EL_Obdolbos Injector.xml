@@ -14,6 +14,8 @@
 【施加效果】
 随机触发共15种效果，每种独立25%几率，持续600秒。
 
+【自主治疗分类】
+特种
 【自主治疗条件】
 不自动使用。
 【自主治疗优先等级】
@@ -28,6 +30,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/Obdolbos/EL_Obdolbos</uiIconPath>
     <statBases>
       <MarketValue>136</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -138,7 +142,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_Obdolbos_Bulk</defName>
-    <label>批量制作Obdolbos鸡尾酒兴奋剂注射器</label>
+    <label>制作Obdolbos鸡尾酒兴奋剂注射器x4</label>
     <description>制作4支Obdolbos鸡尾酒兴奋剂注射器。</description>
     <jobString>正在批量制作Obdolbos鸡尾酒兴奋剂注射器。</jobString>
     <workAmount>1920</workAmount>

@@ -20,6 +20,8 @@
 视觉能力-15%，延迟270秒/持续30秒；
 意识-15%，延迟270秒/持续30秒。
 
+【自主治疗分类】
+镇痛、机体修复
 【自主治疗条件】
 处于征召状态且疼痛大于30%/有正在生效的包含随机造成部位伤害效果的针剂hediff。
 【自主治疗优先等级】
@@ -34,6 +36,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/Propital/EL_Propital</uiIconPath>
     <statBases>
       <MarketValue>196</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -164,7 +168,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_Propital_Bulk</defName>
-    <label>制作4个Propital注射器</label>
+    <label>制作Propital注射器x4</label>
     <description>制作一批4支Propital注射器。</description>
     <jobString>正在制作Propital注射器。</jobString>
     <workAmount>1600</workAmount>

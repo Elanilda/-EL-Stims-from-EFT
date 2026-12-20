@@ -16,6 +16,8 @@
 愈合系数+10%，延迟0秒/持续60秒；
 每秒消耗0.003饮食值，延迟0秒/持续120秒。
 
+【自主治疗分类】
+止血
 【自主治疗条件】
 失血速率预计死亡时间小于等于游戏内8小时。
 【自主治疗优先等级】
@@ -30,6 +32,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/AHF1-M/EL_AHF1-M</uiIconPath>
     <statBases>
       <MarketValue>107</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -151,7 +155,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_AHF1M_Bulk</defName>
-    <label>制作4个AHF1-M注射器</label>
+    <label>制作AHF1-M注射器x4</label>
     <description>制作一批4支AHF1-M止血注射器。</description>
     <jobString>正在制作AHF1-M注射器。</jobString>
     <workAmount>1440</workAmount>

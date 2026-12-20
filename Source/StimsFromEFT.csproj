@@ -22,15 +22,17 @@
 
   <!-- 1.6: 程序集在 RimWorldWin64_Data\Managed(无RimWorld.dll, RimWorld命名空间在Assembly-CSharp内),
        Unity走原生模块。1.6.4871与1.7的成员级API一致, 源码无需条件编译, 仅引用布局不同 -->
+  <!-- 输出 {1.6,1.7}\Assemblies: 版本隔离目录, 经根目录LoadFolders.xml按游戏版本挂载
+       (1.7加载器递归扫描全部已挂载文件夹的Assemblies/, 双版本dll必须隔离) -->
   <PropertyGroup Condition="'$(Configuration)'=='Release16'">
     <ManagedPath>$(RimWorldPath)\RimWorldWin64_Data\Managed</ManagedPath>
-    <OutputPath>..\Assemblies\1.6\</OutputPath>
+    <OutputPath>..\1.6\Assemblies\</OutputPath>
   </PropertyGroup>
 
-  <!-- 1.7+: 程序集在游戏根目录(Unity已替换为Waylith引擎), 输出 Assemblies\1.7 -->
+  <!-- 1.7+: 程序集在游戏根目录(Unity已替换为Waylith引擎), 输出 1.7\Assemblies -->
   <PropertyGroup Condition="'$(Configuration)'!='Release16'">
     <ManagedPath>$(RimWorldPath)</ManagedPath>
-    <OutputPath>..\Assemblies\1.7\</OutputPath>
+    <OutputPath>..\1.7\Assemblies\</OutputPath>
   </PropertyGroup>
 
   <ItemGroup Condition="'$(Configuration)'!='Release16'">

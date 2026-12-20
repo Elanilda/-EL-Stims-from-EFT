@@ -14,6 +14,8 @@
 携带能力×200%，延迟0秒/持续900秒；
 每10秒对随机非骨骼身体部位造成1点代谢损伤，延迟0秒/持续900秒。
 
+【自主治疗分类】
+携行强化
 【自主治疗条件】
 处于征召状态且身上携带物品超过携带能力上限。
 【自主治疗优先等级】
@@ -28,6 +30,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/M.U.L.E/EL_M.U.L.E</uiIconPath>
     <statBases>
       <MarketValue>968</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -149,7 +153,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_MULE_Bulk</defName>
-    <label>制作4个M.U.L.E兴奋剂注射器</label>
+    <label>制作M.U.L.E兴奋剂注射器x4</label>
     <description>制作一批4支M.U.L.E兴奋剂注射器。</description>
     <jobString>正在制作M.U.L.E兴奋剂注射器。</jobString>
     <workAmount>3840</workAmount>

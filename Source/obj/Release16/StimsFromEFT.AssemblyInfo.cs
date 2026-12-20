@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release16")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("EL Stims from EFT - Morphine injector system")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f6e904f35ed1fba6979f80aa2b8a09d92a4f84c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e2d21886fa952f0d85290955a188ea0ab8691bf0")]
 [assembly: System.Reflection.AssemblyProductAttribute("StimsFromEFT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StimsFromEFT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj": {}
+    "C:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj": {}
   },
   "projects": {
-    "c:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj": {
+    "C:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj",
+        "projectUniqueName": "C:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj",
         "projectName": "StimsFromEFT",
-        "projectPath": "c:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj",
+        "projectPath": "C:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\StimsFromEFT.csproj",
         "packagesPath": "C:\\Users\\73595\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\obj\\",
+        "outputPath": "C:\\Users\\73595\\Desktop\\艾兰\\workplace\\[EL]Stims from EFT\\Source\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\73595\\AppData\\Roaming\\NuGet\\NuGet.Config"

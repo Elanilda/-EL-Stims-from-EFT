@@ -19,6 +19,8 @@
 愈合系数×80%，延迟40秒/持续181秒；
 血液过滤-20%，延迟40秒/持续181秒。
 
+【自主治疗分类】
+机体修复
 【自主治疗条件】
 处于征召状态且非solid部位累计伤害大于80。
 【自主治疗优先等级】
@@ -33,6 +35,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/PNB/EL_PNB(16cpd)</uiIconPath>
     <statBases>
       <MarketValue>136</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -153,7 +157,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_PNB_Bulk</defName>
-    <label>制作4个PNB注射器</label>
+    <label>制作PNB注射器x4</label>
     <description>制作一批4支PNB注射器。</description>
     <jobString>正在制作PNB注射器。</jobString>
     <workAmount>1200</workAmount>

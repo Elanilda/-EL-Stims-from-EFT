@@ -10,7 +10,7 @@
   </supportedVersions>
   <packageId>Elanilda.StimsFromEFT</packageId>
   <url>https://github.com/Elanilda/-EL-Stims-from-EFT</url>
-  <modVersion>1.3.1</modVersion>
+  <modVersion>1.3.2</modVersion>
   <modIconPath>UI/EL_SFE_ModIcon</modIconPath>
   <modDependencies>
     <li>

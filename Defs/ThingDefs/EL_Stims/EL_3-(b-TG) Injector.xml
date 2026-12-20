@@ -19,6 +19,8 @@
 每秒消耗0.0025饮食值，延迟120秒/持续120秒；
 意识-15%，延迟120秒/持续45秒。
 
+【自主治疗分类】
+体能
 【自主治疗条件】
 处于征召状态且当前休息值小于0.4。
 【自主治疗优先等级】
@@ -33,6 +35,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/3-(b-TG)/EL_3-(b-TG)</uiIconPath>
     <statBases>
       <MarketValue>144</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -155,7 +159,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_3_bTG_Bulk</defName>
-    <label>制作4个3-(b-TG)兴奋剂注射器</label>
+    <label>制作3-(b-TG)兴奋剂注射器x4</label>
     <description>制作一批4支3-(b-TG)兴奋剂注射器。</description>
     <jobString>正在制作3-(b-TG)兴奋剂注射器。</jobString>
     <workAmount>1200</workAmount>

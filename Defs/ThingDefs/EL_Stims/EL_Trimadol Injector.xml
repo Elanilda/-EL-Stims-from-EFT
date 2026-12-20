@@ -22,6 +22,8 @@
 每秒恢复0.03休息值，延迟0秒/持续180秒；
 每秒消耗0.01饮食值，延迟0秒/持续180秒。
 
+【自主治疗分类】
+体能
 【自主治疗条件】
 处于征召状态且有消耗休息值的针剂hediff正在生效/处于征召状态且休息值小于0.2。
 【自主治疗优先等级】
@@ -36,6 +38,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/Trimadol/EL_Trimadol</uiIconPath>
     <statBases>
       <MarketValue>392</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -169,7 +173,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_Trimadol_Bulk</defName>
-    <label>制作4个曲马多注射器</label>
+    <label>制作曲马多注射器x4</label>
     <description>制作一批4支曲马多注射器。</description>
     <jobString>正在制作曲马多注射器。</jobString>
     <workAmount>2800</workAmount>

@@ -23,6 +23,8 @@
 每秒对随机非骨骼身体部位造成1点代谢损伤，延迟0秒/持续1800秒；
 每秒消耗0.01休息值，延迟0秒/持续1800秒。
 
+【自主治疗分类】
+感官增强、携行强化
 【自主治疗条件】
 处于征召状态、损伤hediff累计不大于90、休息值大于0.9。
 【自主治疗优先等级】
@@ -37,6 +39,8 @@
       <graphicClass>Graphic_StackCount</graphicClass>
       <drawSize>0.7</drawSize>
     </graphicData>
+    <!-- UI图标钉死单件贴图: uiIconPath使def.uiIcon恒为单件底图(信息卡物品模式原按实际堆叠数取档, 2026-12-20) -->
+    <uiIconPath>Stims/Obd2/EL_Obd2</uiIconPath>
     <statBases>
       <MarketValue>901</MarketValue>
       <SellPriceFactor>0.8</SellPriceFactor>
@@ -165,7 +169,7 @@
   <!-- ============================================================ -->
   <RecipeDef>
     <defName>EL_Make_Obd2_cocktail_Bulk</defName>
-    <label>批量制作Obdolbos 2鸡尾酒兴奋剂注射器</label>
+    <label>制作Obdolbos 2鸡尾酒兴奋剂注射器x4</label>
     <description>制作4支Obdolbos 2鸡尾酒兴奋剂注射器。</description>
     <jobString>正在批量制作Obdolbos 2鸡尾酒兴奋剂注射器。</jobString>
     <workAmount>5760</workAmount>
